@@ -61,12 +61,12 @@ msgid "Hostname"
 msgstr "主機名稱"
 
 msgid "Log chrooted sessions"
-msgstr ""
+msgstr "記錄 chroot 對話"
 
 msgid ""
 "Log the SFTP sessions of chrooted users (members of the sftp-access group) "
 "to the system journal. Shown in the SFTP log."
-msgstr ""
+msgstr "將 chroot 使用者 (sftp-access 群組成員) 的 SFTP 對話記錄到系統日誌。顯示在 SFTP 日誌中。"
 
 msgid "Message"
 msgstr "訊息"

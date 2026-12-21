@@ -62,12 +62,14 @@ msgid "Hostname"
 msgstr "Hostname"
 
 msgid "Log chrooted sessions"
-msgstr ""
+msgstr "chrooted-sessies loggen"
 
 msgid ""
 "Log the SFTP sessions of chrooted users (members of the sftp-access group) "
 "to the system journal. Shown in the SFTP log."
 msgstr ""
+"Log de SFTP-sessies van chrooted-gebruikers (leden van de sftp-access-groep)"
+" in het systeemjournaal. Getoond in het SFTP-logboek."
 
 msgid "Message"
 msgstr "Bericht"

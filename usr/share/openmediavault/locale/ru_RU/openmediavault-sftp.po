@@ -4,8 +4,8 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Дмитрий <bardimnik@rambler.ru>, 2018
 # Asdfgr Wertyu, 2024
+# Дмитрий <bardimnik@rambler.ru>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -14,7 +14,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-10-23 16:29+0000\n"
 "PO-Revision-Date: 2017-11-27 03:31+0000\n"
-"Last-Translator: Asdfgr Wertyu, 2024\n"
+"Last-Translator: Дмитрий <bardimnik@rambler.ru>, 2026\n"
 "Language-Team: Russian (https://app.transifex.com/openmediavault-plugin-developers/teams/1854/ru/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,102 +23,105 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
 msgid "Allow access to sftp-access group only"
-msgstr "Разрешить доступ только к группе sftp-доступ"
+msgstr "Разрешить доступ только группе sftp-access"
 
 msgid "AllowGroups"
 msgstr "Разрешённые группы"
 
 msgid "An SFTP share for the user '%s' and this shared folder already exists."
-msgstr ""
+msgstr "Ресурс SFTP для пользователя '%s' и этой общей папки уже существует."
 
 msgid "Create"
 msgstr "Создать"
 
 msgid "Created share."
-msgstr "Созданная доля."
+msgstr "Ресурс создан."
 
 msgid "Date & Time"
-msgstr "Дата и Время"
+msgstr "Дата и время"
 
 msgid "Edit"
-msgstr "Редактировать"
+msgstr "Изменить"
 
 msgid "Edit share."
-msgstr "Редактировать долю."
+msgstr "Изменение ресурса."
 
 msgid "Enable"
 msgstr "Включить"
 
 msgid "Enable keyboard-interactive authentication."
-msgstr "Включите интерактивную аутентификацию клавиатуры."
+msgstr "Включить аутентификацию keyboard-interactive"
 
 msgid "Enable public key authentication."
-msgstr "Включите аутентификацию с открытым ключом."
+msgstr "Включить аутентификацию по открытому ключу."
 
 msgid "Extra options"
-msgstr "Дополнительные опции"
+msgstr "Дополнительные параметры"
 
 msgid "Hostname"
 msgstr "Имя хоста"
 
 msgid "Log chrooted sessions"
-msgstr ""
+msgstr "Записывать chroot-сессии в журнал"
 
 msgid ""
 "Log the SFTP sessions of chrooted users (members of the sftp-access group) "
 "to the system journal. Shown in the SFTP log."
 msgstr ""
+"Записывать SFTP-сессии chroot-пользователей (членов группы sftp-access) в "
+"системный журнал. Отображается в журнале SFTP."
 
 msgid "Message"
 msgstr "Сообщение"
 
 msgid "Password authentication"
-msgstr "Аутентификация по паролю "
+msgstr "Аутентификация по паролю"
 
 msgid ""
 "Please check the <a href='http://www.openbsd.org/cgi-"
 "bin/man.cgi?query=sshd_config&sektion=5' target='_blank'>manual page</a> for"
 " more details."
 msgstr ""
-"Пожалуйста, проверьте <a href='http\\://www.openbsd.org/cgi-"
-"bin/man.cgi?query=sshd_config&sektion=5' target='_blank'>manual page</a> для"
-" получения более подробной информации."
+"Подробности см. в <a href='http://www.openbsd.org/cgi-"
+"bin/man.cgi?query=sshd_config&sektion=5' target='_blank'>руководстве</a>."
 
 msgid "Port"
 msgstr "Порт"
 
 msgid "Port number. Choose a different one from the default ssh server"
-msgstr "Номер порта. Выберите другой сервер ssh по умолчанию"
+msgstr ""
+"Номер порта. Выберите порт, отличный от стандартного порта SSH-сервера."
 
 msgid "Public key authentication"
-msgstr "Аутентификация с открытым ключом"
+msgstr "Аутентификация по открытому ключу"
 
 msgid "SFTP"
 msgstr "SFTP"
 
 msgid "Select a username ..."
-msgstr "Выберите имя пользователя ..."
+msgstr "Выберите пользователя ..."
 
 msgid "Settings"
 msgstr "Настройки"
 
 msgid "Sftp"
-msgstr "Sftp"
+msgstr "SFTP"
 
 msgid "Shared folder"
 msgstr "Общая папка"
 
 msgid "Shared folder to give user access to when connecting via sftp."
-msgstr "Общая папка для доступа пользователей при подключении через sftp."
+msgstr ""
+"Общая папка, к которой пользователь получает доступ при подключении по SFTP."
 
 msgid "Shares"
-msgstr "Акции"
+msgstr "Ресурсы"
 
 msgid "Username"
 msgstr "Имя пользователя"
 
 msgid "n/a"
-msgstr "n/a"
+msgstr "н/д"
 
 msgid "sftp"
 msgstr "sftp"

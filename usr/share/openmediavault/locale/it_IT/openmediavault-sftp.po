@@ -29,6 +29,8 @@ msgstr "Gruppi consentiti"
 
 msgid "An SFTP share for the user '%s' and this shared folder already exists."
 msgstr ""
+"Una condivisione SFTP dell'utente '%s' e questa cartella condivisa esiste "
+"già."
 
 msgid "Create"
 msgstr "Crea"
@@ -61,12 +63,14 @@ msgid "Hostname"
 msgstr "Hostname"
 
 msgid "Log chrooted sessions"
-msgstr ""
+msgstr "Logga le sessioni in chroot"
 
 msgid ""
 "Log the SFTP sessions of chrooted users (members of the sftp-access group) "
 "to the system journal. Shown in the SFTP log."
 msgstr ""
+"Logga le sessioni SFTP degli utenti in chroot (membri del gruppo sftp-"
+"access) nel journal di sistema. Vengono mostrate nel log SFTP."
 
 msgid "Message"
 msgstr "Messaggio"
